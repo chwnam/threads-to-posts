@@ -32,7 +32,6 @@ class ScrapSupport implements Support
     {
         $id                = $threadsMedia['id'] ?? '';
         $mediaType         = $threadsMedia['media_type'] ?? '';
-        $mediaUrl          = $threadsMedia['media_url'] ?? '';
         $owner             = $threadsMedia['owner']['id'] ?? '';
         $shortcode         = $threadsMedia['shortcode'] ?? '';
         $text              = $threadsMedia['text'] ?? '';
@@ -41,7 +40,6 @@ class ScrapSupport implements Support
         $repostedPostId    = $threadsMedia['reposted_post']['id'] ?? '';
         $isQuotePost       = $threadsMedia['is_quote_post'] ?? false;
         $quotedPostId      = $threadsMedia['quoted_post']['id'] ?? '';
-        $linkAttachmentUrl = $threadsMedia['link_attachment_url'] ?? '';
         $toplicTag         = $threadsMedia['topic_tag'] ?? '';
         $datetime          = date_create_from_format('Y-m-d\TH:i:sO', $timestamp);
 
@@ -83,15 +81,11 @@ class ScrapSupport implements Support
             $output['meta_input']['_ttp_quoted_post_id'] = $quotedPostId;
         }
 
-        // 'media_url' field
-        if ($mediaUrl) {
-            $output['meta_input']['_ttp_media_url'] = $mediaUrl;
-        }
+        // 'media_url' field is skipped as of 1.0.0-beta.8.
+        // The URLs are just temporal. You cannot use them permamently.
 
-        // 'link_attachment_url' field
-        if ($linkAttachmentUrl) {
-            $output['meta_input']['_ttp_link_attachment_url'] = $linkAttachmentUrl;
-        }
+        // 'link_attachment_url' field is skipped as of 1.0.0-beta.8.
+        // The URLs are just temporal. You cannot use them permanently.
 
         // 'toplic_tag' field
         if ($toplicTag) {

@@ -96,12 +96,7 @@ if (!defined('ABSPATH')) {
                 Media URL
             </th>
             <td>
-                <?php if ($this->get('media_url')) : ?>
-                    <a href="<?php echo esc_url($this->get('media_url')); ?>"
-                       target="ttp-media_url">
-                        <?php echo esc_html($this->get('media_url')); ?>
-                    </a>
-                <?php endif; ?>
+                As of 1.0.0-beta.8, media URL is not stored anymore.
             </td>
         </tr>
         <tr>
@@ -109,12 +104,7 @@ if (!defined('ABSPATH')) {
                 Link Attachemnt URL
             </th>
             <td>
-                <?php if ($this->get('link_attachment_url')) : ?>
-                    <a href="<?php echo esc_url($this->get('link_attachment_url')); ?>"
-                       target="ttp-link_attachment_url">
-                        <?php echo esc_html($this->get('link_attachment_url')); ?>
-                    </a>
-                <?php endif; ?>
+                As of 1.0.0-beta.8, link attachemnt URL is not stored anymore.
             </td>
         </tr>
         <tr>
@@ -167,6 +157,14 @@ if (!defined('ABSPATH')) {
                 </td>
             </tr>
         <?php endif; ?>
+        <tr>
+            <th scope="row">
+                Favorite
+            </th>
+            <td>
+                Coming soon
+            </td>
+        </tr>
         <!-- <tr>
             <th scope="row">
             </th>

@@ -55,6 +55,7 @@ class AdminEdit implements Module
     public function editMetaBoxes(): void
     {
         remove_meta_box('submitdiv', 'ttp_threads', 'side');
+        remove_meta_box('tagsdiv-ttp_tag', 'ttp_threads', 'side');
     }
 
     /**

@@ -2,6 +2,13 @@
 
 ## Beta Phase
 
+### 1.0.0-beta.8
+
+2026-02-05
+
+- Show topic tag menu in the admin.
+- Do not store 'media_url' and 'link_attachment_url' anymore. The URLs are just tomporary.
+
 ### 1.0.0-beta.7
 
 2025-10-16
