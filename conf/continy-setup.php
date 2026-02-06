@@ -7,6 +7,7 @@ use Chwnam\ThreadsToPosts\Vendor\Bojaghi\AdminAjax\AdminPost;
 use Chwnam\ThreadsToPosts\Vendor\Bojaghi\Continy\Continy;
 use Chwnam\ThreadsToPosts\Vendor\Bojaghi\CustomPosts\CustomPosts;
 use Chwnam\ThreadsToPosts\Vendor\Bojaghi\Tax\CustomTaxonomies;
+use Chwnam\ThreadsToPosts\Vendor\Bojaghi\SeedObjects\SeedObjects;
 use Chwnam\ThreadsToPosts\Vendor\Bojaghi\Cron;
 use Chwnam\ThreadsToPosts\Vendor\Bojaghi\Fields;
 use Chwnam\ThreadsToPosts\Vendor\Bojaghi\Template;
@@ -47,6 +48,7 @@ return [
         'bojaghi/customPosts'  => CustomPosts::class,
         'bojaghi/customTax'    => CustomTaxonomies::class,
         'bojachi/cronSched'    => Cron\CronSchedule::class,
+        'bojaghi/seedObjects'  => SeedObjects::class,
         'bojaghi/template'     => Template\Template::class,
         'ttp/actvDctv'         => Modules\ActivationDeactivation::class,
         'ttp/adminAjaxHandler' => Modules\AdminAjaxHandler::class,
@@ -82,6 +84,7 @@ return [
         'bojachi/cronSched'                   => dirname(TTP_MAIN) . '/conf/cron-sched-setup.php',
         'bojaghi/customPosts'                 => dirname(TTP_MAIN) . '/conf/custom-posts-setup.php',
         'bojaghi/customTax'                   => dirname(TTP_MAIN) . '/conf/custom-tax-setup.php',
+        'bojaghi/seedObjects'                 => dirname(TTP_MAIN) . '/conf/seed-objects-setup.php',
         'bojaghi/template'                    => [
             [
                 'infix'  => 'tmpl',
@@ -135,7 +138,8 @@ return [
         '_'    => [
             'bojaghi/cron',
             'bojachi/cronSched',
-            'ttp/actvDctv',
+            'ttp/actvDctv', // before than bojaghi/sesedObjects
+            'bojaghi/seedObjects',
             function () {
                 if ('cli' === php_sapi_name() && (defined('WP_CLI') && WP_CLI)) {
                     \WP_CLI::add_command('ttp', CliHandler::class);

@@ -16,7 +16,7 @@ return [
     // Begin: ttp_threads
     [
         // post_type 
-        'ttp_threads',
+        TTP_CPT_TREADS,
         // arguments
         [
             'label'                           => __('Threads', 'ttp'),
@@ -66,7 +66,7 @@ return [
             'show_in_nav_menus'               => false,
             'show_in_admin_bar'               => false,
             'show_in_rest'                    => false,
-            'rest_base'                       => 'ttp_threads',
+            'rest_base'                       => TTP_CPT_TREADS,
             'rest_namespace'                  => 'wp/v2',
             'rest_controller_class'           => \WP_REST_Posts_Controller::class,
             'autosave_rest_controller_class'  => \WP_REST_Autosaves_Controller::class,

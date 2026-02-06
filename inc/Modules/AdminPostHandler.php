@@ -2,9 +2,12 @@
 
 namespace Chwnam\ThreadsToPosts\Modules;
 
+use Chwnam\ThreadsToPosts\Supports\FavoriteSupport;
 use Chwnam\ThreadsToPosts\Vendor\Bojaghi\Contract\Module;
 use Chwnam\ThreadsToPosts\Interfaces\TaskRunner;
 use Chwnam\ThreadsToPosts\Supports\TokenSupport;
+use JetBrains\PhpStorm\NoReturn;
+use WP_Error;
 use function Chwnam\ThreadsToPosts\ttpCall;
 use function Chwnam\ThreadsToPosts\ttpGet;
 
@@ -14,6 +17,7 @@ class AdminPostHandler implements Module
      * @uses TokenSupport::getAuthorization()
      * @uses TokenSupport::redirectionCallback()
      */
+    #[NoReturn]
     public function accessToken(): void
     {
         $step = sanitize_key($_GET['step'] ?? '');
@@ -37,6 +41,7 @@ class AdminPostHandler implements Module
      *
      * @return void
      */
+    #[NoReturn]
     public function deleteToken(Options $options): void
     {
         $options->ttp_token->delete();
@@ -48,6 +53,7 @@ class AdminPostHandler implements Module
      *
      * @uses TokenSupport::refreshLongLivedToken()
      */
+    #[NoReturn]
     public function forceRefreshToken(): void
     {
         ttpCall(TokenSupport::class, 'refreshLongLivedToken');
@@ -55,8 +61,27 @@ class AdminPostHandler implements Module
     }
 
     /**
+     * Mark a post as favorite or unfavorite
+     */
+    #[NoReturn]
+    public function setPostFavorite(FavoriteSupport $fav): void
+    {
+        $id    = absint($_REQUEST['post_id'] ?? false);
+        $value = filter_var($_REQUEST['value'] ?? null, FILTER_VALIDATE_BOOLEAN, FILTER_NULL_ON_FAILURE);
+
+        if (!$id || is_null($value)) {
+            wp_die(new WP_Error('error', 'Invalid post id or favorite value.'));
+        }
+
+        $fav->setPostFavorite($id, $value);
+
+        wp_redirect(wp_get_referer());
+    }
+
+    /**
      * @return void
      */
+    #[NoReturn]
     public function updateScrapMode(): void
     {
         if (!current_user_can('manage_options')) {

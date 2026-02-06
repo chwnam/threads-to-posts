@@ -55,7 +55,8 @@
         "ext-pcntl": "*",
         "ext-zlib": "*",
         "psr/log": "^3.0",
-        "bojaghi/custom-taxonomies": "^1.0"
+        "bojaghi/custom-taxonomies": "^1.0",
+        "bojaghi/seed-objects": "^1.1"
     },
     "require-dev": {
         "bojaghi/wp-tests": "^1.1",

@@ -12,6 +12,7 @@ return array(
     'Chwnam\\ThreadsToPosts\\' => array($baseDir . '/inc'),
     'Bojaghi\\Template\\' => array($vendorDir . '/bojaghi/template/src'),
     'Bojaghi\\Tax\\' => array($vendorDir . '/bojaghi/custom-taxonomies/src'),
+    'Bojaghi\\SeedObjects\\' => array($vendorDir . '/bojaghi/seed-objects/src'),
     'Bojaghi\\Helper\\' => array($vendorDir . '/bojaghi/helper/src'),
     'Bojaghi\\Fields\\' => array($vendorDir . '/bojaghi/fields/src'),
     'Bojaghi\\FieldsRender\\' => array($vendorDir . '/bojaghi/fields-render/src'),

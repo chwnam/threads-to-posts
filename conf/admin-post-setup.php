@@ -59,4 +59,17 @@ return [
         '_ttp_update_scrap_mode'                // Automatic nonce check
         // default priority
     ],
+
+    /**
+     * Set post's favorite value
+     *
+     * @uses AdminPostHandler::setPostFavorite()
+     */
+    [
+        'ttp_set_post_favorite',                // action
+        'ttp/adminPostHandler@setPostFavorite', // callback
+        SubmitBase::ONLY_PRIV,                  // logged-in user only
+        'nonce',                                // automatic nonce check
+        // default priority
+    ],
 ];

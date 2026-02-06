@@ -2,10 +2,12 @@
 
 namespace Chwnam\ThreadsToPosts\Modules;
 
+use Chwnam\ThreadsToPosts\Supports\FavoriteSupport;
 use Chwnam\ThreadsToPosts\Vendor\Bojaghi\Contract\Module;
 use WP_Post;
 use WP_Query;
 use WP_Screen;
+use function Chwnam\ThreadsToPosts\ttpGet;
 use function Chwnam\ThreadsToPosts\ttpGetTemplate;
 use function Chwnam\ThreadsToPosts\ttpPostPermalink;
 use function Chwnam\ThreadsToPosts\ttpUnprefix;
@@ -132,6 +134,9 @@ class AdminEdit implements Module
             'topic_tag'           => get_post_meta($post->ID, '_ttp_topic_tag', true),
             'username'            => get_post_meta($post->ID, '_ttp_username', true),
             'show_embed'          => false,
+            // WP related data
+            'post_id'             => $post->ID,
+            'is_favorited'        => ttpGet(FavoriteSupport::class)->isPostFavorited($post->ID),
         ];
 
         $referer = wp_get_referer();

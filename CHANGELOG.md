@@ -2,6 +2,16 @@
 
 ## Beta Phase
 
+### 1.0.0-beta.9
+
+2026-02-06
+
+- Add 'bojaghi/seed-'
+- Add 'favorite' feature.
+- Polish capabilities of taxonomy 'ttp_tag'.
+
+NOTE: You need to deactivate the plugin and activate it again to take both effects.
+
 ### 1.0.0-beta.8
 
 2026-02-05

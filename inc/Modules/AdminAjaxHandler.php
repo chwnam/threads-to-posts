@@ -10,12 +10,9 @@ use Chwnam\ThreadsToPosts\Supports\Threads\Crawler;
 use Chwnam\ThreadsToPosts\Supports\Threads\Fields;
 use Chwnam\ThreadsToPosts\Supports\Threads\PostFields;
 use Chwnam\ThreadsToPosts\Vendor\Bojaghi\Contract\Module;
-use Exception;
 use JetBrains\PhpStorm\NoReturn;
-use function Chwnam\ThreadsToPosts\ttpCall;
 use function Chwnam\ThreadsToPosts\ttpGet;
 use function Chwnam\ThreadsToPosts\ttpGetApi;
-use function Chwnam\ThreadsToPosts\ttpGetLogger;
 
 class AdminAjaxHandler implements Module
 {
