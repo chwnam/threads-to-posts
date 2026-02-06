@@ -11,23 +11,24 @@ class ComposerStaticInit3be140a8e41c36b1f7b075290f3dc526
     );
 
     public static $prefixLengthsPsr4 = array (
-        'P' => 
+        'P' =>
         array (
             'Psr\\Log\\' => 8,
             'Psr\\Container\\' => 14,
         ),
-        'M' => 
+        'M' =>
         array (
             'Monolog\\' => 8,
         ),
-        'C' => 
+        'C' =>
         array (
             'Chwnam\\ThreadsToPosts\\' => 22,
         ),
-        'B' => 
+        'B' =>
         array (
             'Bojaghi\\Template\\' => 17,
             'Bojaghi\\Tax\\' => 12,
+            'Bojaghi\\SeedObjects\\' => 20,
             'Bojaghi\\Helper\\' => 15,
             'Bojaghi\\Fields\\' => 15,
             'Bojaghi\\FieldsRender\\' => 21,
@@ -40,59 +41,63 @@ class ComposerStaticInit3be140a8e41c36b1f7b075290f3dc526
     );
 
     public static $prefixDirsPsr4 = array (
-        'Psr\\Log\\' => 
+        'Psr\\Log\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/log/src',
         ),
-        'Psr\\Container\\' => 
+        'Psr\\Container\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/container/src',
         ),
-        'Monolog\\' => 
+        'Monolog\\' =>
         array (
             0 => __DIR__ . '/..' . '/monolog/monolog/src/Monolog',
         ),
-        'Chwnam\\ThreadsToPosts\\' => 
+        'Chwnam\\ThreadsToPosts\\' =>
         array (
             0 => __DIR__ . '/../..' . '/inc',
         ),
-        'Bojaghi\\Template\\' => 
+        'Bojaghi\\Template\\' =>
         array (
             0 => __DIR__ . '/..' . '/bojaghi/template/src',
         ),
-        'Bojaghi\\Tax\\' => 
+        'Bojaghi\\Tax\\' =>
         array (
             0 => __DIR__ . '/..' . '/bojaghi/custom-taxonomies/src',
         ),
-        'Bojaghi\\Helper\\' => 
+        'Bojaghi\\SeedObjects\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/bojaghi/seed-objects/src',
+        ),
+        'Bojaghi\\Helper\\' =>
         array (
             0 => __DIR__ . '/..' . '/bojaghi/helper/src',
         ),
-        'Bojaghi\\Fields\\' => 
+        'Bojaghi\\Fields\\' =>
         array (
             0 => __DIR__ . '/..' . '/bojaghi/fields/src',
         ),
-        'Bojaghi\\FieldsRender\\' => 
+        'Bojaghi\\FieldsRender\\' =>
         array (
             0 => __DIR__ . '/..' . '/bojaghi/fields-render/src',
         ),
-        'Bojaghi\\CustomPosts\\' => 
+        'Bojaghi\\CustomPosts\\' =>
         array (
             0 => __DIR__ . '/..' . '/bojaghi/custom-posts/src',
         ),
-        'Bojaghi\\Cron\\' => 
+        'Bojaghi\\Cron\\' =>
         array (
             0 => __DIR__ . '/..' . '/bojaghi/cron/src',
         ),
-        'Bojaghi\\Contract\\' => 
+        'Bojaghi\\Contract\\' =>
         array (
             0 => __DIR__ . '/..' . '/bojaghi/contract/src',
         ),
-        'Bojaghi\\Continy\\' => 
+        'Bojaghi\\Continy\\' =>
         array (
             0 => __DIR__ . '/..' . '/bojaghi/continy/src',
         ),
-        'Bojaghi\\AdminAjax\\' => 
+        'Bojaghi\\AdminAjax\\' =>
         array (
             0 => __DIR__ . '/..' . '/bojaghi/admin-ajax/src',
         ),
@@ -111,6 +116,7 @@ class ComposerStaticInit3be140a8e41c36b1f7b075290f3dc526
         'Chwnam\\ThreadsToPosts\\Modules\\Logger' => __DIR__ . '/../..' . '/inc/Modules/Logger.php',
         'Chwnam\\ThreadsToPosts\\Modules\\Options' => __DIR__ . '/../..' . '/inc/Modules/Options.php',
         'Chwnam\\ThreadsToPosts\\Modules\\Scripts' => __DIR__ . '/../..' . '/inc/Modules/Scripts.php',
+        'Chwnam\\ThreadsToPosts\\Supports\\FavoriteSupport' => __DIR__ . '/../..' . '/inc/Supports/FavoriteSupport.php',
         'Chwnam\\ThreadsToPosts\\Supports\\OptionTaskQueue' => __DIR__ . '/../..' . '/inc/Supports/OptionTaskQueue.php',
         'Chwnam\\ThreadsToPosts\\Supports\\Pages\\AdminTabbed' => __DIR__ . '/../..' . '/inc/Supports/Pages/AdminTabbed.php',
         'Chwnam\\ThreadsToPosts\\Supports\\Pages\\ScrapPage' => __DIR__ . '/../..' . '/inc/Supports/Pages/ScrapPage.php',
@@ -155,6 +161,12 @@ class ComposerStaticInit3be140a8e41c36b1f7b075290f3dc526
         'Chwnam\\ThreadsToPosts\\Vendor\\Bojaghi\\Fields\\Option\\OptionFactory' => __DIR__ . '/..' . '/bojaghi/fields/src/Option/OptionFactory.php',
         'Chwnam\\ThreadsToPosts\\Vendor\\Bojaghi\\Helper\\Facades' => __DIR__ . '/..' . '/bojaghi/helper/src/Facades.php',
         'Chwnam\\ThreadsToPosts\\Vendor\\Bojaghi\\Helper\\Helper' => __DIR__ . '/..' . '/bojaghi/helper/src/Helper.php',
+        'Chwnam\\ThreadsToPosts\\Vendor\\Bojaghi\\SeedObjects\\CommentSeed' => __DIR__ . '/..' . '/bojaghi/seed-objects/src/CommentSeed.php',
+        'Chwnam\\ThreadsToPosts\\Vendor\\Bojaghi\\SeedObjects\\PostSeed' => __DIR__ . '/..' . '/bojaghi/seed-objects/src/PostSeed.php',
+        'Chwnam\\ThreadsToPosts\\Vendor\\Bojaghi\\SeedObjects\\Seed' => __DIR__ . '/..' . '/bojaghi/seed-objects/src/Seed.php',
+        'Chwnam\\ThreadsToPosts\\Vendor\\Bojaghi\\SeedObjects\\SeedObjects' => __DIR__ . '/..' . '/bojaghi/seed-objects/src/SeedObjects.php',
+        'Chwnam\\ThreadsToPosts\\Vendor\\Bojaghi\\SeedObjects\\TermSeed' => __DIR__ . '/..' . '/bojaghi/seed-objects/src/TermSeed.php',
+        'Chwnam\\ThreadsToPosts\\Vendor\\Bojaghi\\SeedObjects\\UserSeed' => __DIR__ . '/..' . '/bojaghi/seed-objects/src/UserSeed.php',
         'Chwnam\\ThreadsToPosts\\Vendor\\Bojaghi\\Tax\\CustomTaxonomies' => __DIR__ . '/..' . '/bojaghi/custom-taxonomies/src/CustomTaxonomies.php',
         'Chwnam\\ThreadsToPosts\\Vendor\\Bojaghi\\Template\\Template' => __DIR__ . '/..' . '/bojaghi/template/src/Template.php',
         'Chwnam\\ThreadsToPosts\\Vendor\\Monolog\\Attribute\\AsMonologProcessor' => __DIR__ . '/..' . '/monolog/monolog/src/Monolog/Attribute/AsMonologProcessor.php',

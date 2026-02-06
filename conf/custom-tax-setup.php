@@ -9,10 +9,10 @@ return [
     // 'ttp_tag' BEGIN
     [
         // Taxonomy name. Maximum 32 characters.
-        'ttp_tag',
+        TTP_TAX_TAG,
 
         // Object types. Required.
-        ['ttp_threads'],
+        [TTP_CPT_TREADS],
 
         // Arguments.
         [
@@ -55,7 +55,7 @@ return [
             'show_in_menu'          => true,
             'show_in_nav_menus'     => false,
             'show_in_rest'          => false,
-            'rest_base'             => 'ttp_tag',
+            'rest_base'             => TTP_TAX_TAG,
             'rest_namespace'        => 'wp/v2',
             'rest_controller_class' => \WP_REST_Terms_Controller::class,
             'show_tagcloud'         => false,
@@ -63,13 +63,19 @@ return [
             'show_admin_column'     => true,
             'meta_box_cb'           => null,
             'meta_box_sanitize_cb'  => null,
+            'capabilities'          => [
+                'manage_terms' => 'manage_ttp_tag',
+                'edit_terms'   => 'edit_ttp_tag',
+                'delete_terms' => 'delete_ttp_tag',
+                'assign_terms' => 'assign_ttp_tag',
+            ],
             'rewrite'               => [
-                'slug'         => 'ttp_tag',
+                'slug'         => TTP_TAX_TAG,
                 'with_front'   => true,
                 'hierarchical' => false,
                 'ep_mask'      => EP_NONE,
             ],
-            'query_var'             => 'ttp_tag',
+            'query_var'             => TTP_TAX_TAG,
             'update_count_callback' => null,
             'sort'                  => false,
             'args'                  => [],

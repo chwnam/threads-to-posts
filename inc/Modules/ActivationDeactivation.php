@@ -3,6 +3,7 @@
 namespace Chwnam\ThreadsToPosts\Modules;
 
 use Chwnam\ThreadsToPosts\Vendor\Bojaghi\Contract\Module;
+use function Chwnam\ThreadsToPosts\ttpGet;
 
 class ActivationDeactivation implements Module
 {
@@ -17,6 +18,11 @@ class ActivationDeactivation implements Module
         // Add caps
         $admin = get_role('administrator');
         foreach (self::getCustomPostCaps() as $cap) {
+            $admin->add_cap($cap);
+        }
+        // To add tax, make sure that the taxonomies should be registered properly.
+        ttpGet('bojaghi/customTax');
+        foreach (self::getCustomTaxCaps() as $cap) {
             $admin->add_cap($cap);
         }
     }
@@ -50,6 +56,18 @@ class ActivationDeactivation implements Module
             'edit_published_threads_posts',
             'edit_threads_post',
             'edit_threads_posts',
+        ];
+    }
+
+    /**
+     * Add required ttp_tag caps
+     *
+     * return string[]
+     */
+    private static function getCustomTaxCaps(): array
+    {
+        return [
+            'manage_ttp_tag',
         ];
     }
 }

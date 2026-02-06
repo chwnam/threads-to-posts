@@ -22,6 +22,8 @@ use Chwnam\ThreadsToPosts\Vendor\Bojaghi\Template\Template;
  *  - text: string
  *  - timestamp: string
  *  - username: string
+ *  - post_id: int
+ *  - is_favorited: bool
  */
 
 if (!defined('ABSPATH')) {
@@ -162,7 +164,29 @@ if (!defined('ABSPATH')) {
                 Favorite
             </th>
             <td>
-                Coming soon
+                <?php if ($this->get('is_favorited')) : ?>
+                    <span class="dashicons dashicons-star-filled"></span>
+                    My favorite.
+                    <a href="<?php
+                    echo esc_url(
+                            sprintf(
+                                    'admin-post.php?action=ttp_set_post_favorite&nonce=%s&post_id=%d&value=no',
+                                    wp_create_nonce('ttp_set_post_favorite'),
+                                    $this->get('post_id'),
+                            )
+                    );
+                    ?>">Click here</a> to unfavorite it.
+                <?php else: ?>
+                    Not marked as favorite. <a href="<?php
+                    echo esc_url(
+                            sprintf(
+                                    'admin-post.php?action=ttp_set_post_favorite&nonce=%s&post_id=%d&value=yes',
+                                    wp_create_nonce('ttp_set_post_favorite'),
+                                    $this->get('post_id'),
+                            )
+                    );
+                    ?>">Click here</a> to mark as my favorite.
+                <?php endif; ?>
             </td>
         </tr>
         <!-- <tr>

@@ -3,7 +3,7 @@
         'name' => 'chwnam/theads-to-posts',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'ca5a9dc7605b2088c4e2d2836997dc7684fa0a18',
+        'reference' => '78f031cf5280d1218ed6fbe5594dee23bd454de6',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -91,6 +91,15 @@
             'aliases' => array(),
             'dev_requirement' => false,
         ),
+        'bojaghi/seed-objects' => array(
+            'pretty_version' => '1.1.0',
+            'version' => '1.1.0.0',
+            'reference' => '3c48fa77d93b01d8b1b36174ef1eaa7e7891cff4',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../bojaghi/seed-objects',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
         'bojaghi/template' => array(
             'pretty_version' => '1.0.1',
             'version' => '1.0.1.0',
@@ -112,7 +121,7 @@
         'chwnam/theads-to-posts' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'ca5a9dc7605b2088c4e2d2836997dc7684fa0a18',
+            'reference' => '78f031cf5280d1218ed6fbe5594dee23bd454de6',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

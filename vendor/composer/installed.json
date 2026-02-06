@@ -432,6 +432,57 @@
             "install-path": "../bojaghi/helper"
         },
         {
+            "name": "bojaghi/seed-objects",
+            "version": "1.1.0",
+            "version_normalized": "1.1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/bojaghi/seed-objects.git",
+                "reference": "3c48fa77d93b01d8b1b36174ef1eaa7e7891cff4"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/bojaghi/seed-objects/zipball/3c48fa77d93b01d8b1b36174ef1eaa7e7891cff4",
+                "reference": "3c48fa77d93b01d8b1b36174ef1eaa7e7891cff4",
+                "shasum": ""
+            },
+            "require": {
+                "bojaghi/contract": "^1.0",
+                "bojaghi/helper": "^1.0",
+                "php": ">=8.0"
+            },
+            "require-dev": {
+                "bojaghi/wp-tests": "^1.0",
+                "phpunit/phpunit": "^9",
+                "yoast/phpunit-polyfills": "^3.0"
+            },
+            "time": "2026-02-06T14:32:45+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Bojaghi\\SeedObjects\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "changwoo",
+                    "email": "ep6tri@hotmail.com"
+                }
+            ],
+            "description": "Seed objects module.",
+            "homepage": "https://github.com/bojaghi/seed-objects",
+            "support": {
+                "issues": "https://github.com/bojaghi/seed-objects/issues",
+                "source": "https://github.com/bojaghi/seed-objects/tree/1.1.0"
+            },
+            "install-path": "../bojaghi/seed-objects"
+        },
+        {
             "name": "bojaghi/template",
             "version": "1.0.1",
             "version_normalized": "1.0.1.0",
