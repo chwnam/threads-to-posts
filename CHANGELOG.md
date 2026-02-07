@@ -1,12 +1,20 @@
-# 변경 기록
+# CHANGELOG
 
 ## Beta Phase
+
+### 1.0.0-beta.10
+
+2026-02-08
+
+- Fix an error when fetching a single threads post.
+- Add 'Clear' buttons in the admin tester page.
+- Let the logger log errors when testing API call fails.
 
 ### 1.0.0-beta.9
 
 2026-02-06
 
-- Add 'bojaghi/seed-'
+- Add 'bojaghi/seed-objects'.
 - Add 'favorite' feature.
 - Polish capabilities of taxonomy 'ttp_tag'.
 

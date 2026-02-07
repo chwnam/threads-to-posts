@@ -63,7 +63,7 @@ class PostFields extends Fields
         self::GIF_URL,
         self::POLL_ATTACHMENT,
         self::TOPIC_TAG,
-        self::IS_SPOILER_MEDIA,
+        // self::IS_SPOILER_MEDIA, // it causes an error when calling API.
         self::TEXT_ENTITIES,
         self::TEXT_ATTACHMENT,
         self::GHOST_POST_STATUS,

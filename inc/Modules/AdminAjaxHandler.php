@@ -13,6 +13,7 @@ use Chwnam\ThreadsToPosts\Vendor\Bojaghi\Contract\Module;
 use JetBrains\PhpStorm\NoReturn;
 use function Chwnam\ThreadsToPosts\ttpGet;
 use function Chwnam\ThreadsToPosts\ttpGetApi;
+use function Chwnam\ThreadsToPosts\ttpGetLogger;
 
 class AdminAjaxHandler implements Module
 {
@@ -47,7 +48,7 @@ class AdminAjaxHandler implements Module
             switch ($type) {
                 case 'posts':
                     $output = $api->getUserThreads(
-                        ['fields' => PostFields::getFields(Fields::ID, PostFields::TEXT)]
+                        ['fields' => PostFields::getFields(Fields::ID, PostFields::MEDIA_TYPE, PostFields::TEXT)]
                     );
                     // Hide access token
                     if (isset($output['paging']['next'])) {
@@ -82,6 +83,7 @@ class AdminAjaxHandler implements Module
                     break;
             }
         } catch (ApiCallException $e) {
+            ttpGetLogger()->error($e->getMessage());
             wp_die($e->getMessage());
         }
 

@@ -3,6 +3,7 @@ jQuery(function ($) {
         const wrap = this,
             rawOutput = $('.ttp-raw_output', wrap),
             retrieve = $('button[type="button"]', wrap),
+            clear = $('button[type="reset"]', wrap),
             action = retrieve.data('action'),
             nonce = retrieve.data('nonce');
 
@@ -20,6 +21,10 @@ jQuery(function ($) {
                     wrap,
                 });
             }
+        })
+
+        clear.on('click', () => {
+            rawOutput.html('')
         })
 
         return this;
